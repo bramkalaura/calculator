@@ -1,0 +1,29 @@
+#calculator { 
+    display: flex;
+  justify-content: center; 
+  flex-direction: column;
+  max-width: 360px;
+}
+#display {
+    font-size: 40px;
+    text-align: right;
+    border: 2px solid #041741;
+}
+.button {
+    font-size: 40px;
+    width: 90px;
+    height: 60px;
+
+}
+.row {
+    display: flex;
+
+}
+
+body{
+    max-width: 1oovw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
